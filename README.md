@@ -1,0 +1,2 @@
+# HOME-TKJ..
+JURUSAN TKJ
